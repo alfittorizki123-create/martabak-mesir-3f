@@ -1,28 +1,9 @@
 import './App.css'
+import { businessInfo, menuItems, strengths } from './data/landingData'
 
-const brandName = 'Martabak Mesir 3F'
-const whatsappNumber = '6281234567890'
-const whatsappMessage = 'Halo, saya ingin pesan Martabak Mesir 3F.'
-const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
-const businessAddress = 'Jl. Contoh UMKM No. 3, Kota Anda'
-const businessHours = 'Setiap hari, 16.00 - 23.00'
-const mapsUrl = 'https://maps.google.com'
-
-const menuItems = [
-  {
-    name: 'Martabak Mesir Biasa',
-    description: 'Martabak Mesir isi ayam dengan kulit renyah, rasa gurih, dan kuah kari hangat.',
-    price: 'Rp11.000',
-    label: 'Menu utama',
-  },
-]
-
-const strengths = [
-  'Dibuat dadakan saat ada pesanan',
-  'Kulit renyah dengan isian tebal',
-  'Bumbu kari gurih dan hangat',
-  'Cocok untuk cemilan, makan malam, dan acara kecil',
-]
+const whatsappUrl = `https://wa.me/${businessInfo.whatsappNumber}?text=${encodeURIComponent(
+  businessInfo.whatsappMessage,
+)}`
 
 function App() {
   return (
@@ -30,7 +11,7 @@ function App() {
       <header className="header">
         <a href="#" className="brand">
           <span className="brandMark">3F</span>
-          <span>{brandName}</span>
+          <span>{businessInfo.brandName}</span>
         </a>
 
         <nav className="nav">
@@ -43,7 +24,6 @@ function App() {
       </header>
 
       <section className="hero">
-        <p className="eyebrow">Fresh dari gerai 3F</p>
 
         <h1>
           Martabak Mesir hangat untuk sore yang lebih gurih.
@@ -51,7 +31,7 @@ function App() {
         </h1>
 
         <p className="heroText">
-          Nikmati martabak Mesir dengan kulit renyah, isian tebal, dan bumbu kari
+          Nikmati martabak Mesir dengan kulit renyah, isian tebal, dan bumbu cuka
           yang harum. Dibuat saat dipesan agar sampai ke meja tetap fresh.
         </p>
 
@@ -60,16 +40,14 @@ function App() {
             Order via WhatsApp
           </a>
 
-          <a className="secondaryButton" href="#menu">
-            Lihat menu
-          </a>
+          
         </div>
       </section>
 
       <section className="menuSection" id="menu">
-        <div className="sectionHeading">
-          <p className="eyebrow">Menu unggulan</p>
-          <h2>Satu menu andalan, dibuat hangat saat dipesan.</h2>
+        <div className="sectionHeading menuHeading">
+          <p className="eyebrow">Menu utama kami</p>
+          <h2>Martabak Mesir isi ayam.</h2>
         </div>
 
                 <div className="menuGrid singleMenuGrid">
@@ -126,15 +104,15 @@ function App() {
         <div className="infoPanel">
           <div>
             <strong>Alamat</strong>
-            <span>{businessAddress}</span>
+            <span>{businessInfo.address}</span>
           </div>
 
           <div>
             <strong>Jam buka</strong>
-            <span>{businessHours}</span>
+            <span>{businessInfo.hours}</span>
           </div>
 
-          <a href={mapsUrl} target="_blank" rel="noreferrer">
+          <a href={businessInfo.mapsUrl}target="_blank" rel="noreferrer">
             Buka Google Maps
           </a>
         </div>
@@ -149,7 +127,7 @@ function App() {
         </a>
       </section>
             <footer className="footer">
-        <span>{brandName}</span>
+        <span>{businessInfo.brandName}</span>
 
         <div>
           <a href={whatsappUrl} target="_blank" rel="noreferrer">
