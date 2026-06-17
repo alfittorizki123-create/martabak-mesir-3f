@@ -1,5 +1,6 @@
 import './App.css'
 import { businessInfo, menuItems, strengths } from './data/landingData'
+import martabakImage from './assets/martabak-mesir.png'
 
 const whatsappUrl = `https://wa.me/${businessInfo.whatsappNumber}?text=${encodeURIComponent(
   businessInfo.whatsappMessage,
@@ -51,7 +52,7 @@ function App() {
         </div>
 
                 <div className="menuGrid singleMenuGrid">
-          {menuItems.map((item, index) => (
+          {menuItems.map((item) => (
             <article className="menuCard featuredMenuCard" key={item.name}>
               <div className="menuCardTop">
                 <div>
@@ -60,8 +61,8 @@ function App() {
                 </div>
               </div>
 
-              <div className="productVisual">
-                <span>{index + 1}</span>
+              <div className="productVisual productPhoto">
+                <img src={martabakImage} alt={item.name} />
               </div>
 
               <div className="menuCardBottom">
@@ -93,11 +94,11 @@ function App() {
       </section>
             <section className="locationSection" id="lokasi">
         <div className="locationCopy">
-          <p className="eyebrow">Lokasi & jam buka</p>
-          <h2>Ambil langsung atau pesan dulu lewat WhatsApp.</h2>
+          <p className="eyebrow">Lokasi & sistem pesanan</p>
+          <h2>Pesan online, kami antar sesuai jadwal.</h2>
           <p>
-            Simpan nomor Martabak Mesir 3F agar mudah pesan lagi. Data alamat dan maps
-            masih placeholder, nanti tinggal diganti saat data asli sudah siap.
+            Martabak Mesir 3F melayani pesanan dalam jumlah banyak. Konfirmasi jumlah,
+            alamat pengantaran, dan jadwal antar langsung lewat WhatsApp.
           </p>
         </div>
 
@@ -108,7 +109,7 @@ function App() {
           </div>
 
           <div>
-            <strong>Jam buka</strong>
+            <strong>Sistem pesanan</strong>
             <span>{businessInfo.hours}</span>
           </div>
 
