@@ -2,9 +2,10 @@ export const businessInfo = {
   brandName: 'Martabak Mesir 3F',
   whatsappNumber: '6281234567890',
   whatsappMessage: 'Halo, saya ingin pesan Martabak Mesir 3F.',
-  address: 'Jl. Contoh UMKM No. 3, Kota Anda',
-  hours: 'Setiap hari, 16.00 - 23.00',
-  mapsUrl: 'https://maps.google.com',
+  address: 'Jl. Purnama VI, Perumahan BMP 4 Blok. A No.4, Siak Hulu,Kampar',
+  hours: 'Senin - Sabtu, 07.00 - 16.00',
+  mapsUrl: 'https://maps.app.goo.gl/Y8tRKUUchBhC6C9E7',
+  mapsEmbedUrl: 'https://www.google.com/maps?q=0.4300135,101.4509561&z=17&output=embed',
 }
 
 export const menuItems = [
@@ -20,5 +21,5 @@ export const strengths = [
   'Dibuat dadakan saat ada pesanan',
   'Kulit renyah dengan isian ayam gurih',
   'Bumbu kari hangat sebagai pelengkap',
-  'Cocok untuk cemilan sore dan makan malam ringan',
+  'Cocok untuk cemilan sore dan makan malam ringan'
 ]

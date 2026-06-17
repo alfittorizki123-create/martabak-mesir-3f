@@ -101,7 +101,7 @@ function App() {
           </p>
         </div>
 
-        <div className="infoPanel">
+                <div className="infoPanel">
           <div>
             <strong>Alamat</strong>
             <span>{businessInfo.address}</span>
@@ -112,7 +112,15 @@ function App() {
             <span>{businessInfo.hours}</span>
           </div>
 
-          <a href={businessInfo.mapsUrl}target="_blank" rel="noreferrer">
+          <iframe
+            className="mapFrame"
+            src={businessInfo.mapsEmbedUrl}
+            title="Lokasi Martabak Mesir 3F"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+
+          <a href={businessInfo.mapsUrl} target="_blank" rel="noreferrer">
             Buka Google Maps
           </a>
         </div>
