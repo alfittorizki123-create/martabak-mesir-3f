@@ -10,28 +10,10 @@ const mapsUrl = 'https://maps.google.com'
 
 const menuItems = [
   {
-    name: 'Martabak Mesir Original',
-    description: 'Kulit renyah, isian daging berbumbu, telur, daun bawang, dan kuah kari.',
-    price: 'Rp25.000',
-    label: 'Favorit',
-  },
-  {
-    name: 'Martabak Mesir Spesial',
-    description: 'Porsi lebih tebal dengan tambahan isian dan rasa gurih yang lebih kuat.',
-    price: 'Rp32.000',
-    label: 'Best Seller',
-  },
-  {
-    name: 'Martabak Mesir Keju',
-    description: 'Perpaduan gurih khas martabak Mesir dengan lembutnya keju.',
-    price: 'Rp35.000',
-    label: 'Baru',
-  },
-  {
-    name: 'Martabak Mini Mesir',
-    description: 'Ukuran kecil untuk cemilan sore, tetap renyah dan hangat.',
-    price: 'Rp15.000',
-    label: 'Snack',
+    name: 'Martabak Mesir Biasa',
+    description: 'Martabak Mesir isi ayam dengan kulit renyah, rasa gurih, dan kuah kari hangat.',
+    price: 'Rp11.000',
+    label: 'Menu utama',
   },
 ]
 
@@ -87,16 +69,16 @@ function App() {
       <section className="menuSection" id="menu">
         <div className="sectionHeading">
           <p className="eyebrow">Menu unggulan</p>
-          <h2>Pilih martabak favoritmu.</h2>
+          <h2>Satu menu andalan, dibuat hangat saat dipesan.</h2>
         </div>
 
-        <div className="menuGrid">
+                <div className="menuGrid singleMenuGrid">
           {menuItems.map((item, index) => (
-            <article className="menuCard" key={item.name}>
+            <article className="menuCard featuredMenuCard" key={item.name}>
               <div className="menuCardTop">
                 <div>
-                  <h3>{item.name}</h3>
                   <span>{item.label}</span>
+                  <h3>{item.name}</h3>
                 </div>
               </div>
 
@@ -106,7 +88,11 @@ function App() {
 
               <div className="menuCardBottom">
                 <p>{item.description}</p>
-                <strong>{item.price}</strong>
+
+                <div className="priceAction">
+                  <span>Harga terjangkau</span>
+                  <strong>{item.price}</strong>
+                </div>
               </div>
             </article>
           ))}
